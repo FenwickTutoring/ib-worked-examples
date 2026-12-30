@@ -10,6 +10,10 @@
   },
   "homepage": "https://examsearcher.com",
   "privacyPolicyUrl": "https://examsearcher.com/privacy",
+  "termsOfServiceUrl": "https://examsearcher.com/terms",
+  "documentationUrl": "https://github.com/FenwickTutoring/ib-worked-examples/blob/main/ib-physics-worked-examples/README.md",
+  "supportUrl": "https://github.com/FenwickTutoring/ib-worked-examples/blob/main/ib-physics-worked-examples/README.md",
+  "repository": "https://github.com/FenwickTutoring/ib-worked-examples",
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "IB",
