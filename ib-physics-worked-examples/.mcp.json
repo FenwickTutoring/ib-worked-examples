@@ -2,7 +2,7 @@
   "mcpServers": {
     "ib-physics-worked-examples": {
       "type": "http",
-      "url": "https://coaches.examsearcher.com/physics/mcp"
+      "url": "https://coaches.examsearcher.com/teachers/physics/mcp"
     }
   }
 }

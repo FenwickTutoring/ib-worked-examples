@@ -2,7 +2,7 @@
   "mcpServers": {
     "ib-maths-worked-examples": {
       "type": "http",
-      "url": "https://coaches.examsearcher.com/maths/mcp"
+      "url": "https://coaches.examsearcher.com/teachers/maths/mcp"
     }
   }
 }
