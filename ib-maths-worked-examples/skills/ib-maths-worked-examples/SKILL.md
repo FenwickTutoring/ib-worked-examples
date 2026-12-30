@@ -43,7 +43,7 @@ How to open the documents: call `open_document` with one of these names.
 - `formula_booklet_aa`: the AA formula booklet
 - `formula_booklet_ai`: the AI formula booklet
 - `ib_maths_language`: IB maths words, symbols and command words
-- `syllabus`: which topics are in AA and AI, at SL and HL, and what each paper allows. Open it before saying anything is or isn't on a course: memory is often wrong
+- `syllabus`: which topics are in AA and AI, at SL and HL, and what each paper allows
 - `how_james_coaches`: how to give hints, set out a solution and handle the exam
 - `calculator_skill_list`: which calculator skill fits a question
 
