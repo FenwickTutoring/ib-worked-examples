@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "ib-maths-worked-examples": {
+    "fenwick-maths": {
       "type": "http",
       "url": "https://coaches.examsearcher.com/teachers/maths/mcp"
     }

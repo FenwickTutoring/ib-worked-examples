@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "ib-physics-worked-examples": {
+    "fenwick-physics": {
       "type": "http",
       "url": "https://coaches.examsearcher.com/teachers/physics/mcp"
     }
