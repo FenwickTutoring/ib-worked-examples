@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ib-maths-worked-examples": {
+      "type": "http",
+      "url": "https://coaches.examsearcher.com/maths/mcp"
+    }
+  }
+}

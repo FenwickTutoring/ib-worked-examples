@@ -1,0 +1,19 @@
+{
+  "name": "ib-maths-worked-examples",
+  "displayName": "IB Maths worked examples",
+  "version": "1.0.0",
+  "description": "For IB Maths teachers and tutors: turn a question into a clear worked example for your own students, with the booklet's formulas, IB wording and steps for their calculator.",
+  "author": {
+    "name": "Fenwick Tutoring",
+    "email": "hello@examsearcher.com",
+    "url": "https://examsearcher.com"
+  },
+  "homepage": "https://examsearcher.com",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "IB",
+    "maths",
+    "teachers",
+    "worked examples"
+  ]
+}
